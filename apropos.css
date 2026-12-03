@@ -21,6 +21,8 @@ header {
 	width: 100%;
 	font-family: "Minecraft";
 	border-bottom: 4px solid #844fc6;
+	top: 0;
+	left: 0;
 }
 
 header nav {
@@ -53,12 +55,10 @@ a:hover {
 	-webkit-text-stroke: 1px white; /*met les contours des mots en blanc*/
 }
 
-
-
 h1 {
 	text-align: center;
 	font-family: "VCR_OSD_MONO_1.001";
-    padding-top: 124px; /* place sous le header fixe */
+	padding-top: 124px; /* place sous le header fixe */
 }
 
 .histoire {

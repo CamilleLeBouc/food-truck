@@ -21,6 +21,8 @@ header {
 	width: 100%;
 	font-family: "Minecraft";
 	border-bottom: 4px solid #844fc6;
+	top: 0;
+	left: 0;
 }
 
 header nav {
@@ -61,18 +63,17 @@ a:hover {
 }
 
 h1 {
-    padding-top: 124px; /* place sous le header fixe */
-    font-family: "VCR_OSD_MONO_1.001";
-    text-align: center;
+	padding-top: 124px; /* place sous le header fixe */
+	font-family: "VCR_OSD_MONO_1.001";
+	text-align: center;
 }
-h2{
-    font-family: "VCR_OSD_MONO_1.001";
-}
-
-.contact{
-    font-family: "VCR_OSD_MONO_1.001";
+h2 {
+	font-family: "VCR_OSD_MONO_1.001";
 }
 
+.contact {
+	font-family: "VCR_OSD_MONO_1.001";
+}
 
 footer {
 	background-color: black;

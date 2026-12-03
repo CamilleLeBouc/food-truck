@@ -22,6 +22,8 @@ header {
 	font-family: "Minecraft";
 	border-bottom: 4px solid #844fc6;
 	z-index: 10;
+	top: 0;
+	left: 0;
 }
 
 header nav {
@@ -67,7 +69,6 @@ h1 {
 .blanc {
 	-webkit-text-stroke: 1.5px white;
 }
-
 
 .carte {
 	max-width: 1100px;
@@ -208,4 +209,20 @@ footer p {
 	color: gray;
 	font-size: 14px;
 	margin: 10px 0 0;
+}
+
+.btn-recette {
+	font-family: "Minecraft";
+	font-size: 16px;
+	color: white;
+	background-color: #844fc6;
+	border: 2px solid white;
+	padding: 8px 14px;
+	margin-top: 12px;
+	cursor: pointer;
+}
+
+.plat-info .recette {
+	color: white;
+	margin-top: 12px;
 }
