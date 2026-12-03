@@ -1,0 +1,211 @@
+html,
+body {
+	padding: 0;
+	margin: 0;
+	font-size: 50px;
+	background-color: black;
+}
+@font-face {
+	font-family: "Minecraft";
+	src: url("./font/Minecraft.ttf") format("truetype");
+}
+
+@font-face {
+	font-family: "VCR_OSD_MONO_1.001";
+	src: url("./font/VCR_OSD_MONO_1.001.ttf") format("truetype");
+}
+
+header {
+	background-color: black;
+	position: fixed;
+	width: 100%;
+	font-family: "Minecraft";
+	border-bottom: 4px solid #844fc6;
+	z-index: 10;
+}
+
+header nav {
+	text-align: center;
+	height: 120px;
+	line-height: 120px; /* centre le texte verticalement */
+	white-space: nowrap; /* garde tout sur une seule ligne */
+}
+
+header .menu-titre {
+	display: inline-block;
+	width: 220px; /* même largeur pour les 4 liens */
+	margin: 0 100px; /* espace en plus de chaque côté */
+	font-size: 35px;
+}
+
+header img[src="image/logo_pixelfood.jpg"] {
+	width: 120px;
+	height: 120px;
+	object-fit: contain;
+	vertical-align: middle; /* aligne le logo avec le texte */
+}
+
+a {
+	text-decoration: none;
+	color: #844fc6;
+}
+
+a:hover {
+	-webkit-text-stroke: 1px white; /*met les contours des mots en blanc*/
+}
+
+h1 {
+	text-align: center;
+	font-family: "VCR_OSD_MONO_1.001";
+	padding-top: 124px; /* place sous le header fixe */
+	margin: 40px 0 0;
+}
+
+.violet {
+	color: #844fc6;
+}
+.blanc {
+	-webkit-text-stroke: 1.5px white;
+}
+
+
+.carte {
+	max-width: 1100px;
+	margin: 0 auto;
+	padding: 50px 30px 60px;
+	font-family: "VCR_OSD_MONO_1.001";
+}
+
+.categorie {
+	margin-bottom: 60px;
+}
+
+.categorie h2 {
+	font-family: "Minecraft";
+	font-size: 42px;
+	margin: 0 0 20px;
+	padding-bottom: 10px;
+	border-bottom: 4px solid #844fc6; /* même trait que le header */
+}
+
+.categorie ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	font-size: 0; /* supprime l'espace entre les cartes inline-block */
+}
+
+.plat {
+	display: inline-block; /* 2 cartes par ligne, sans flexbox */
+	vertical-align: top;
+	position: relative;
+	box-sizing: border-box;
+	width: calc(50% - 12px);
+	min-height: 180px;
+	margin: 0 24px 24px 0;
+	padding: 20px 140px 20px 24px; /* place à droite pour le prix */
+	background-color: black;
+	border: 3px solid #844fc6;
+	box-shadow: 6px 6px 0 #844fc6; /* ombre pixel */
+}
+
+.plat:nth-child(even) {
+	margin-right: 0;
+}
+
+.plat:hover {
+	border-color: white;
+	box-shadow: 6px 6px 0 white;
+}
+
+.plat-info {
+	overflow: hidden; /* le texte se place à côté de l'image */
+}
+
+.plat-info h3 {
+	font-family: "Minecraft";
+	font-size: 26px;
+	color: white;
+	margin: 0 0 6px;
+}
+
+.plat-info p {
+	font-size: 20px;
+	color: gray;
+	margin: 0;
+}
+
+.prix {
+	position: absolute;
+	top: 20px;
+	right: 24px;
+	font-family: "Minecraft";
+	font-size: 30px;
+	color: #844fc6;
+	white-space: nowrap;
+}
+
+.plat-image img {
+	float: left;
+	width: 110px;
+	height: 110px;
+	object-fit: cover;
+	border: 3px solid #844fc6;
+	margin-right: 20px;
+}
+
+.tag {
+	font-family: "VCR_OSD_MONO_1.001";
+	font-size: 14px;
+	color: black;
+	background-color: #844fc6;
+	padding: 2px 8px;
+	margin-left: 6px;
+	vertical-align: middle;
+}
+
+.formule {
+	text-align: center;
+	padding: 30px;
+	border: 4px solid #844fc6;
+	box-shadow: 8px 8px 0 #844fc6;
+}
+
+.formule h2 {
+	font-family: "Minecraft";
+	font-size: 36px;
+	color: white;
+	margin: 0 0 10px;
+}
+
+.formule p {
+	font-size: 30px;
+	color: white;
+	margin: 0;
+}
+
+footer {
+	background-color: black;
+	border-top: 4px solid #844fc6; /* même trait que le header */
+	text-align: center; /* centre tout le contenu */
+	padding: 30px 0;
+	font-family: "VCR_OSD_MONO_1.001";
+	font-size: 20px;
+}
+
+footer img {
+	width: 120px;
+	height: 120px;
+	object-fit: contain;
+}
+
+footer nav a {
+	display: inline-block; /* liens côte à côte */
+	margin: 15px 20px;
+}
+
+footer p {
+	color: gray;
+	font-size: 14px;
+	margin: 10px 0 0;
+}
